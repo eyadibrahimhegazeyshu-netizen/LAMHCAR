@@ -1,0 +1,461 @@
+ 
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+animation:fadeIn 1s ease;
+}
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+:root{
+    --bg:#f5f7fb; --card:#fff; --text:#111827; --muted:#6b7280; --primary:#0ea5e9; --primary-dark:#0284c7; --shadow:0 10px 30px rgba(0,0,0,.08); --radius:18px;
+    }
+    body.dark{
+        --bg:#0b1220;
+        --card:#111827;
+        --text:#f3f4f6;
+        --muted:#9ca3af;
+        --primary:#38bdf8;
+        --primary-dark:#0ea5e9;
+        --shadow:0 10px 30px rgba(0,0,0,.35);        
+    }
+    *{
+        box-sizing:border-box;
+        margin:0;padding:0;
+    }
+    body{
+        font-family:system-ui,Segoe UI,Tahoma,Arial,sans-serif;
+        background:var(--bg);color:var(--text);
+        transition:.3s;line-height:1.6;
+    }
+    .container{
+        width:min(1200px,92%);
+        margin:auto;
+    }
+    .nav{
+        position:sticky;
+        top:0;
+        z-index:50;
+        backdrop-filter:blur(10px);
+        background: color-mix(in srgb,var(--card)85%,transparent);
+        border-bottom:1px solid rgba(0,0,0,.06);
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
+    .logo{font-weight:800;font-size:1.2rem;}
+    .nav ul{display:flex;list-style:none;gap:18px;}
+    .nav a{text-decoration:none;color:var(--text);font-weight:600;}
+    .actions{display:flex;gap:10px;}
+    .btn{border:none;padding:10px 14px;border-radius:12px;cursor:pointer;font-weight:700;background:var(--primary);color:#fff;transition:.2s;}
+    .btn:hover{background:var(--primary-dark);}
+    .btn.ghost{background:transparent;color:var(--text);border:1px solid rgba(128,128,128,.3);}
+    
+/*carosel tap */ 
+    .carousel-wrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:50vh; 
+  padding-bottom: 250px;
+}
+
+.carousel{
+  position:relative;
+}
+
+.slide{
+  position:absolute;
+  width:clamp(200px, 60vw, 400px);
+  height:clamp(150px, 40vw, 250px);
+
+  object-fit:cover;
+  border-radius:10px;
+  transition: all 0.6s ease;
+  opacity:0;
+}
+
+.center{
+  left:50%;
+  transform:translateX(-50%) scale(1);
+  z-index:3;
+  opacity:1;
+}
+
+.left{
+  left:0;
+  transform:scale(0.8);
+  opacity:0.6;
+  z-index:2;
+}
+
+.right{
+  right:0;
+  transform:scale(0.8);
+  opacity:0.6;
+  z-index:2;
+}
+
+
+
+    /* CARS GRID */
+.section{
+    padding:40px 0;
+}
+.section h2{
+    margin-bottom:18px;
+}
+.cars-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+}
+.car{
+  cursor:pointer;
+}
+.car{
+    background:var(--card);border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:var(--shadow);
+    display:flex;
+    flex-direction:column;
+    transition:.25s;
+}
+.car:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.car img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+.car-body{
+    padding:14px;
+    display:grid;
+    gap:8px;
+}
+
+.tag{
+    display:inline-block;
+    padding:4px 8px;
+    border-radius:999px;
+    background:rgba(14,165,233,.15);
+    color:var(--primary-dark);
+    font-size:.8rem;
+}
+    
+
+.row{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        gap:8px;
+    }
+    
+    /* Responsive */
+
+@media(max-width:1200px){
+    .hero-slider{width:80%;height:380px;}
+    .hero-slider .card{width:260px;height:360px;}
+}
+
+@media(max-width:900px){
+    .hero-slider{width:100%;height:300px;}
+    .hero-slider .card{width:220px;height:300px;}
+    .cars-grid{grid-template-columns:1fr;}
+}
+
+@media(max-width:600px){
+    .hero-slider .card{width:180px;height:250px;}
+}
+@media(max-width:600px){
+  .nav ul{
+    display:none;
+  }
+}
+/* fotter */
+
+
+.footer-container{
+  display:flex;
+  justify-content:space-around;
+  flex-wrap:wrap;
+  max-width:1000px;
+  margin:auto;
+}
+
+.footer-section{
+  width:250px;
+  margin:10px;
+}
+
+.footer-section h3{
+  margin-bottom:15px;
+}
+
+.footer-section a{
+  display:block;
+  color: var(--muted);
+  text-decoration:none;
+  margin:6px 0;
+  transition: all 0.3s ease;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:20px;
+  border-top:1px solid #333;
+  padding-top:10px;
+  font-size:14px;
+}
+
+
+.footer-section a:hover{
+  color:#278faf;
+  transform: translateX(5px); /* حركة خفيفة */
+}
+
+
+.footer{
+  background: var(--card);
+  color: var(--text);
+  padding:40px 0 20px;
+  margin-top:50px;
+  box-shadow: var(--shadow);
+}
+
+.footer-section a{
+  color: var(--muted);
+  transition: all 0.3s ease;
+}
+
+.footer-section a:hover{
+  color: var(--primary);
+  transform: translateX(5px);
+}
+
+/*butttn hover*/
+button{
+    padding: 15px  40px;
+    font-size: 1.2rem;
+    color: #fafafa;
+    background: rgb(3, 3, 3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0  5px 15px rgba(0, 255, 255,  .1),
+    inset 0 1px  5px  rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    }  
+    button:hover{
+    color: #000;
+    background: linear-gradient(135deg , #0ff , #09f);
+    box-shadow: 0  0  25px #0ff ,0  0  50px  #09f;
+    transform: translateY(-3px);
+    }
+
+    
+/* the carasoul*/
+/* الكاروسيل */
+.carousel2{
+  position:relative;
+  max-width:1200px;
+  margin:auto;
+  overflow:hidden;
+}
+
+/* الحاوية */
+.cards-1{
+  display:flex;
+  gap:20px;
+  transition: transform 0.5s ease;
+}
+
+
+/* Tablet */
+@media (max-width: 992px){
+  .cardtwo{
+    flex:0 0 calc((100% - 40px) / 3);
+  }
+}
+
+@media (max-width: 600px){
+  .cardtwo{
+    flex:0 0 calc((100% - 20px) / 2);
+  }
+}
+
+
+
+
+/* h2 model */
+.h2model{
+    padding-bottom: 10px;
+}
+
+
+
+.slider{
+    display: flex;
+    overflow-x:hidden;
+    scroll-behavior: smooth;
+    margin: 0 40px ;
+    
+}
+
+.cardtwo{
+      background:var(--card);border-radius:var(--radius);
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 200px;
+    text-align: center;
+    margin: 0 10px;
+    flex-shrink:0 ;
+    
+}
+.cardtwo img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+.cardtwo:hover{
+  transform: translateY(-10px) scale(1.05);
+}
+
+
+/* 🔥 ads section */
+.ads-box{
+  display:flex;
+  gap:20px;
+  padding:40px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+/* الكارت */
+.ad-card{
+  width:280px;
+  background:var(--card);
+  border-radius:20px;
+  overflow:hidden;
+  text-decoration:none;
+  color:var(--text);
+  transition:.4s;
+  backdrop-filter:blur(15px);
+  position:relative;
+}
+
+/* الصورة */
+.ad-card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+}
+
+/* النص */
+.ad-info{
+  padding:15px;
+}
+
+/* hover effect */
+.ad-card:hover{
+  transform:translateY(-10px) scale(1.03);
+  box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+/* glow */
+.ad-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg,transparent,rgba(0,255,255,.2),transparent);
+  opacity:0;
+  transition:.4s;
+}
+
+.ad-card:hover::after{
+  opacity:1;
+}
+#themeBtn{
+  transition:.3s;
+}
+
+#themeBtn:hover{
+  transform:scale(1.1) rotate(5deg);
+}
+.car-link{
+  text-decoration:none;
+  color:inherit;
+  display:block;
+}
+.car-link:hover{
+  transform: scale(1.02);
+}
+.nav{
+  box-shadow: var(--shadow);
+}
+.car{
+  opacity:0;
+  transform:translateY(40px);
+  animation:fadeUp .6s forwards;
+}
+
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+.prev, .next{
+  position:absolute;
+  top:50%;
+  border:none;
+  padding:10px 15px;
+  cursor:pointer;
+  border-radius:10px;
+  z-index:5;
+}
+
+.prev{ left:10px; }
+.next{ right:10px; }
+
+.nav a:hover{
+  color: var(--primary);
+}
+.topbtn{
+margin-left: 600px;
+}
+.CARH{
+font-size: 22px;
+}
+
+#loader{
+position:fixed;
+width:100%;
+height:100%;
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.spinner{
+width:50px;
+height:50px;
+border:5px solid #fff;
+border-top:5px solid #0ff;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+100%{transform:rotate(360deg);}
+}

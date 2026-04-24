@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cars Cinematic Pro</title>
+
+<link rel="stylesheet" href="allextrapages.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+<section id="home">
+
+<div class="cursor" id="cursor"></div>
+
+<nav class="navbar">
+  <h2>🔥 سياره في لمح البصر</h2>
+  <button id="modeBtn" class="btnmod" onclick="toggleMode()"><span id="icon">🌙</span></button>
+</nav>
+
+<section class="hero">
+  <h1 class="title">KIA </h1>
+  <p class="subtitle">الفخامة • القوة • التكنولوجيا</p>
+</section>
+</section>
+
+<section id="cars">
+
+<section class="section">
+ <!-- 🚗 CAR -->
+  <div class="car reverse">
+    <img src="CARS_PHOTOS/كيا/كيا k 4.jpg"alt="img">
+    <div class="gallery">
+    <img src="CARS_PHOTOS/كيا/K 5/WhatsApp 28_01_2026 12_11_00 ص.png"alt="img">
+    <img src="CARS_PHOTOS/كيا/K 5/WhatsApp 28_01_2026 12_11_01 ص.png"alt="img">
+    <img src="CARS_PHOTOS/كيا/K 5/WhatsApp 28_01_2026 12_11_02 ص.png"alt="img">
+     <button class="btnn">للتواصل</button>
+   <p class="year"><2026/p>
+    </div>
+    <div class="info">
+      <h2> كيا K5</h2>
+           <button class="btn" onclick="show(this)">Details</button>
+
+    </div>
+  </div>
+
+   <!-- 🚗 CAR -->
+  <div class="car">
+    <img src="CARS_PHOTOS/كيا/كيا تاسمان.jpg"alt="img">
+    <div class="gallery">
+    <img src="CARS_PHOTOS/كيا/TASMAN/WhatsApp 28_01_2026 12_38_47 ص.png"alt="img">
+    <img src="CARS_PHOTOS/كيا/TASMAN/WhatsApp 28_01_2026 12_38_52 ص.png"alt="img">
+    <img src="CARS_PHOTOS/كيا/TASMAN/WhatsApp 28_01_2026 12_38_57 ص.png"alt="img">
+     <button class="btnn">للتواصل</button>
+   <p class="year">2026</p>
+    </div>
+    <div class="info">
+      <h2> كيا تاسمان</h2>
+           <button class="btn" onclick="show(this)">Details</button>
+
+    </div>
+  </div>
+
+   <!-- 🚗 CAR -->
+  <div class="car reverse">
+    <img src="CARS_PHOTOS/كيا/كيا سونيت.jpg"alt="img">
+    <div class="gallery">
+    <img src="CARS_PHOTOS/كيا/SONITE/WhatsApp 28_01_2026 12_42_31 ص.png"alt="img">
+    <img src="CARS_PHOTOS/كيا/SONITE/WhatsApp 28_01_2026 12_42_45 ص.png"alt="img">
+    <img src="CARS_PHOTOS/كيا/SONITE/WhatsApp 28_01_2026 12_42_49 ص.png"alt="img">
+     <button class="btnn">للتواصل</button>
+   <p class="year">2026</p>
+    </div>
+    <div class="info">
+      <h2> كيا سونيت</h2>
+           <button class="btn" onclick="show(this)">Details</button>
+
+    </div>
+  </div>
+</section>
+</section>
+
+<button id="topBtn" class="topbtn">↑</button>
+<a href="index.html" class="backbtn"><button>الرجوع للصفحه الرئيسيه</button></a>
+
+
+<section id="features">
+        <section class="fot" id="fot">
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h3>About</h3>
+      <p>We create amazing websites with modern design.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Links</h3>
+      <a href="#home">Home</a>
+      <a href="#cars">Services</a>
+      <a href="#features">Contact</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <a href="https://wa.me/201234567890?text=السلام%20عليكم%20عندي%20استفسار%20عن سياره">Whatsapp</a>
+      <a href="#">Snapshat</a>
+      <a href="https://www.tiktok.com/@hemaa453?_r=1&_t=ZS-94xcTPdK5Cf">Tiktok</a>
+    </div>
+
+  </div>
+
+</section>
+  <div class="footer-bottom">
+    <p>© 2026 All Rights Reserved</p>
+  </div>
+
+</footer>
+</section>
+
+<div class="overlay" id="overlay" onclick="closePopup()"></div>
+<div class="popup" id="popup"></div>
+
+<script src="allextrajspags.js"></script>
+
+</body>
+</html>
